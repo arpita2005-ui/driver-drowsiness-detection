@@ -1,0 +1,6 @@
+numpy>=1.24
+opencv-python>=4.8
+pygame>=2.5
+# Building dlib from source needs CMake and a C++ compiler.
+# On Windows you can install the prebuilt wheel instead: pip install dlib-bin
+dlib>=19.24

@@ -1,0 +1,27 @@
+# Model weights (download separately, see README)
+*.dat
+*.dat.bz2
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs and recordings
+logs/
+*.log
+*.csv
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
